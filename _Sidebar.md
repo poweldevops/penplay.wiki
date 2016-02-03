@@ -1,3 +1,3 @@
 ## Environments
-[NO SK](https://github.com/poweldevops/penplay/wiki/Environment-NO_SK#production)
-[[NO SK int]|Environment-NO_SK#production]]
+[NO SK ext link](https://github.com/poweldevops/penplay/wiki/Environment-NO_SK#production)
+[[NO SK internal link]|Environment-NO_SK#production]
